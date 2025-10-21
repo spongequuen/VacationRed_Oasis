@@ -1,0 +1,108 @@
+
+
+body {
+  background-color: #e6f2ff; /* soft light blue background */
+  color: #003366; /* dark navy blue text */
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #0077cc; /* ocean blue */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #ffcc00; /* golden-yellow hover */
+}
+
+/* Header section */
+header {
+  text-align: center;
+  margin: 20px;
+  padding: 10px;
+}
+
+header h1 {
+  color: #004080; /* deep blue heading */
+  font-size: 2em;
+}
+
+header p {
+  color: #00264d;
+}
+
+/* Destination sections */
+section {
+  background-color: white;
+  color: #003366;
+  border-radius: 10px;
+  margin: 30px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  color: #0077cc;
+  border-bottom: 2px solid #0077cc;
+  padding-bottom: 5px;
+}
+
+/* Image styling */
+img {
+  border-radius: 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.03);
+}
+
+/* Links inside text */
+a {
+  color: #0077cc;
+}
+
+a:hover {
+  color: #005fa3;
+  text-decoration: underline;
+}
+
+/* Footer section */
+footer {
+  background-color: #0077cc;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 15px;
+  border-radius: 0;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 5px;
+  font-size: 0.9em;
+}
+
